@@ -1,0 +1,99 @@
+/* ==UserStyle==
+@name         ARK TVN24 Dark
+@namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/tvn24-dark
+@version      1.0.0
+@description  Eksperymentalny ciemny motyw portalu TVN24. | Vibe coding / AI-assisted development.
+@author       ARK (Arkadiusz-87)
+@license      MIT
+@homepageURL  https://github.com/Arkadiusz-87/ARK-UserStyles
+@supportURL   https://github.com/Arkadiusz-87/ARK-UserStyles/issues
+@updateURL    https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/tvn24-dark.user.css
+==/UserStyle== */
+
+/* Vibe-coded: pomysł, kierunek i testy użytkownika ARK; kod opracowany z pomocą ChatGPT. */
+
+@-moz-document domain("tvn24.pl") {
+    /* ARK TVN24 Dark 1.0.0 | Stylus: tvn24.pl */
+    html { color-scheme:dark; background:#14171d; }
+    [data-ds-theme="news"] {
+    --ds-color-body-background:#14171d!important;
+    --ds-color-surface-main:#1a1e26!important;
+    --ds-color-surface-main-alt:#202530!important;
+    --ds-color-surface-container:#222834!important;
+    --ds-color-surface-container-alt:#1a1e26!important;
+    --ds-color-surface-accent:#202c40!important;
+    --ds-color-surface-accent-alt:#26354c!important;
+    --ds-color-surface-contrast:#202c40!important;
+    --ds-color-text-primary:#e8ecf4!important;
+    --ds-color-text-secondary:#c3cad8!important;
+    --ds-color-text-tertiary:#a3adbf!important;
+    --ds-color-text-quaternary:#929eb2!important;
+    --ds-color-text-primary-hover:#a4ceff!important;
+    --ds-color-link:#9cc5ff!important;
+    --ds-color-accent:#9cc5ff!important;
+    --ds-color-accent-hover:#c4dfff!important;
+    --ds-color-icon:#dce4f1!important;
+    --ds-color-icon-hover:#a4ceff!important;
+    --ds-color-divider:#363f4e!important;
+    --ds-color-outline:#414b5b!important;
+    --ds-color-divider-accent:#465a79!important;
+    --ds-color-outline-accent:#526f99!important;
+    --ds-color-placeholder:#292f3b!important;
+    --ds-color-skeleton:#292f3b!important;
+    --ds-color-skeleton-surface:#202530!important;
+    --ds-color-gray-50:#1a1e26!important;
+    --ds-color-gray-75:#202530!important;
+    --ds-color-gray-100:#292f3b!important;
+    --ds-color-gray-200:#3a4352!important;
+    --ds-color-gray-300:#8d9aaf!important;
+    --ds-color-gray-400:#929eb2!important;
+    --ds-color-gray-500:#a3adbf!important;
+    --ds-color-gray-600:#c3cad8!important;
+    --ds-color-gray-700:#d4dae6!important;
+    --ds-color-gray-800:#e8ecf4!important;
+    --ds-color-blue-50:#202c40!important;
+    --ds-color-blue-200:#26354c!important;
+    --ds-color-blue-600:#9cc5ff!important;
+    --ds-color-blue-500:#a4ceff!important;
+    }
+    body[data-ds-theme="news"] { background:#14171d!important; color:#e8ecf4!important; }
+    .NavigationDesktop, .NavigationMobile { --navigation-desktop-background:#1a1e26!important; --navigation-mobile-background:#1a1e26!important; }
+    .Dropdown { --dropdown-background:#222834!important; --dropdown-bottom-line-color:#222834!important; }
+    .Panel { --panel-background:#1a1e26!important; color:#e8ecf4!important; }
+    .SectionTeaserCard { --section-teaser-card-background:#222834!important; }
+    .TeaserBarMoreButton { --teaser-bar-more-button-more-button-background-color:#222834!important; }
+    :is(.SearchBar--input,.Authors--dropdownList,.FooterSeoLinks,.subscription-catalog-button) {
+    background-color:#222834!important; color:#dce4f1!important;
+    }
+    .SectionMultiTeaser--BLUE {
+    --section-multi-teaser-background:#19365d!important;
+    }
+    :is(.SectionMultiTeaser--DARK,.SectionMultiTeaser--BLUE,.SectionMultiTeaser--NAVY_BLUE) .SectionTeaser {
+    --section-teaser-color:#e8ecf4!important;
+    --section-teaser-color-on-hover:#a4ceff!important;
+    }
+    :is(.SectionMultiTeaser--BLUE,.SectionMultiTeaser--NAVY_BLUE) :is(.Label--info,.Label--link,.Label--default) {
+    --label-color:#c3ddff!important;
+    }
+    .Label--warning { --label-color:#181300!important; }
+    .Button.Button--primary:not(.NavigationDesktop .Button,.NavigationMobile .Button) {
+    --button-background:#285c9b!important; --button-text-color:#fff!important;
+    }
+    .Button.Button--secondary {
+    --button-background:#222834!important; --button-text-color:#b8d6ff!important;
+    }
+    .SocialButton { --social-button-background:#222834!important; }
+    .Poll { --poll-poll-background:#222834!important; --poll-poll-primary-color:#9cc5ff!important; --poll-primary-weak-color:#26354c!important; }
+    .OnlineVote { --online-vote-online-vote-background:#222834!important; --online-vote-online-vote-primary-color:#9cc5ff!important; --online-vote-primary-weak-color:#26354c!important; }
+    :is(._columns_11poj_11,._content_ltqpk_1,._multimedium_z5y5n_1) {
+    background-color:#14171d!important;
+    }
+    .subscription-catalog-button img[src*="tvn24plus.svg"] {
+    filter:brightness(0) invert(1);
+    }
+    .SectionMultiTeaser--YELLOW {
+    --section-multi-teaser-background:#332b13!important;
+    --section-multi-teaser-title-color:#ffe58e!important;
+    }
+    /* KONIEC */
+}
