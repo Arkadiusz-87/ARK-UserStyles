@@ -10,13 +10,13 @@ Nieoficjalne, darmowe ciemne motywy CSS dla polskich serwisów informacyjnych, p
 | Portal | Wersja | Status | Instalacja |
 | --- | --- | --- | --- |
 | Moja Oleśnica | 1.0.4 | Sprawdzony przez autora | [Zainstaluj w Stylus](https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/moja-olesnica-dark.user.css) |
-| TVN24 | 1.0.1 | Eksperymentalny (beta) | [Zainstaluj w Stylus](https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/tvn24-dark.user.css) |
+| TVN24 | 1.0.2 | Eksperymentalny (beta) | [Zainstaluj w Stylus](https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/tvn24-dark.user.css) |
 
 ### Moja Oleśnica
 Ciemne tła, czytelne teksty i artykuły, formularze i sekcja komentarzy. Zachowane kolory fotografii i kategorii. Motyw sprawdzony w Brave przez autora; poprawki komentarzy zostały potwierdzone w praktyce.
 
 ### TVN24
-Ciemna paleta oparta na zmiennych systemu projektowego TVN24 oraz wybranych komponentach witryny. Od wersji 1.0.1 obejmuje również szablon artykułów premium i poprawia kontrast logo oraz nawigacji. Wersja eksperymentalna, wymagająca dalszych testów wizualnych, zwłaszcza przy zmianach struktury portalu.
+Ciemna paleta oparta na zmiennych systemu projektowego TVN24 oraz wybranych komponentach witryny. Od wersji 1.0.1 obejmuje również szablon artykułów premium i poprawia kontrast logo oraz nawigacji. Wersja 1.0.2 uzupełnia styl o poprawki widżetów cen paliw, pogody, kursów walut i sekcji TVN24+, znalezione podczas przeglądu 26 adresów. Wersja eksperymentalna, wymagająca dalszych testów wizualnych, zwłaszcza przy zmianach struktury portalu.
 
 ## Instalacja
 
