@@ -1,5 +1,13 @@
 # Historia zmian
 
+## ARK Onet Dark — 1.0.0 (2026-12-07)
+
+- Pierwszy eksperymentalny motyw strony głównej Onetu, przygotowany metodą vibe codingu.
+- Ciemne powierzchnie, teksty, nagłówek, karty i formularze.
+- Zachowane żółte wyróżnienia oraz kolory zdjęć.
+- Eksperymentalna warstwa dla Wiadomości, Przeglądu Sportowego i Kobiety; wymaga testów.
+- Instalacja UserCSS i adres aktualizacji przez GitHub.
+
 ## ARK TVN24 Dark — 1.0.2 (2026-12-07)
 
 - Przegląd 26 adresów: strona główna, działy, artykuły, TVN24+, Meteo, Biznes i wyniki wyszukiwania.
