@@ -1,0 +1,142 @@
+/* ==UserStyle==
+@name         ARK Onet Dark
+@namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/onet-dark
+@version      1.0.0
+@description  Eksperymentalny ciemny motyw Onetu i wybranych serwisów redakcyjnych. | Vibe coding / AI-assisted development.
+@author       ARK (Arkadiusz-87)
+@license      MIT
+@homepageURL  https://github.com/Arkadiusz-87/ARK-UserStyles
+@supportURL   https://github.com/Arkadiusz-87/ARK-UserStyles/issues
+@updateURL    https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/onet-dark.user.css
+==/UserStyle== */
+
+/* Vibe-coded: pomysł ARK, analiza i kod z pomocą ChatGPT.
+   Bez JavaScriptu, bez ukrywania reklam czy blokad subskrypcji.
+   Zakres celowo ograniczony: nie obejmuje poczty ani logowania. */
+
+@-moz-document domain("www.onet.pl"), domain("wiadomosci.onet.pl"), domain("przegladsportowy.onet.pl"), domain("kobieta.onet.pl") {
+    :root {
+        --ark-bg:#14171d;
+        --ark-panel:#1b2028;
+        --ark-card:#232a35;
+        --ark-border:#363e4b;
+        --ark-text:#e8ecf4;
+        --ark-muted:#b0bac9;
+        --ark-link:#a6caff;
+        --ark-yellow:#ffd200;
+        color-scheme:dark;
+    }
+
+    html, body {
+        background-color:var(--ark-bg)!important;
+        color:var(--ark-text)!important;
+    }
+    body { accent-color:var(--ark-yellow); }
+
+    /* Onet — modułowy szablon strony głównej (nazwy bez skrótów builda). */
+    :is(
+        [class*="Header_header__"], [class*="HeaderSearchForm_wrapper__"],
+        [class*="PageGroup_page__"], [class*="PageGroup_grid__"],
+        [class*="PageGroup_right__"], [class*="Home_Grid__"],
+        [class*="ImportantFeed_Title__"], [class*="ImportantFeed_ImportantMultisourceGridLeft__"],
+        [class*="SectionHeader_sectionHeader__"], [class*="SeoLinks_seoLinks__"],
+        [class*="Footer_pageFooter__"]
+    ) {
+        background-color:var(--ark-bg)!important;
+        border-color:var(--ark-border)!important;
+        color:var(--ark-text)!important;
+    }
+    :is([class*="TallImage_tallImageContentDefault__"],[class*="GamesWidget_cardLink__"]) {
+        background-color:var(--ark-card)!important;
+        color:var(--ark-text)!important;
+    }
+    [class*="TitleWrapper_colorDefault__"],
+    [class*="Common_standardCardTitleDefault__"],
+    [class*="Common_smallCardTitleDefault__"]:not([class*="TitleWrapper_colorCustom__"]),
+    [class*="Common_linkCardTitle__"],
+    [class*="TitleWrapper_withLineClamp__"],
+    [class*="SectionTitle_titleText__"],
+    [class*="DynamicRightFeed_title__"],
+    [class*="SeoLinks_linkItem__"],
+    [class*="Footer_copyrightLink__"] {
+        color:var(--ark-text)!important;
+    }
+    [class*="SponsoringLabel_darkgreySponsoringLabelColor__"] {
+        color:var(--ark-muted)!important;
+    }
+    [class*="WatchAuthorBtn_lightNotWatched__"] {
+        background-color:var(--ark-panel)!important;
+        border-color:var(--ark-border)!important;
+        color:var(--ark-text)!important;
+    }
+
+    /* Teksty i sekcje redakcyjne — ogólna warstwa pomocnicza do dalszych testów. */
+    :is(main,article,[role="main"],header,footer,nav) {
+        color:var(--ark-text);
+    }
+    :is(main,article,[role="main"],header,footer,nav,aside):not([class*="PremiumLogotypes"]):not([class*="ImportantMultisourceGridRight"]) {
+        background-color:var(--ark-bg);
+        border-color:var(--ark-border);
+    }
+    :is(h1,h2,h3,h4,h5,h6,p,figcaption) {
+        color:var(--ark-text)!important;
+    }
+    :is(article,main,[role="main"]) :is(a:not([role="button"]),a:visited) {
+        color:var(--ark-link);
+    }
+    :is(article,main,[role="main"]) :is(h1,h2,h3,h4) a {
+        color:inherit!important;
+    }
+    :is(article,main,[role="main"]) :is(blockquote,pre,table) {
+        background-color:var(--ark-panel)!important;
+        border-color:var(--ark-border)!important;
+        color:var(--ark-text)!important;
+    }
+    :is(td,th,hr) { border-color:var(--ark-border)!important; }
+    :is(figcaption,time,small) { color:var(--ark-muted)!important; }
+
+    /* Pola formularzy; przyciski z kolorami marki zostają bez zmiany. */
+    :is(input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="image"]),textarea,select) {
+        background-color:var(--ark-panel)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    ::placeholder { color:var(--ark-muted)!important; }
+    :focus-visible { outline-color:var(--ark-link); }
+
+    /* Nagłówek — ikony monochromatyczne i logo, bez filtrów na zdjęciach. */
+    [class*="Header_header__"] :is(a,button,span):not([class*="Label_"]) {
+        color:var(--ark-text)!important;
+    }
+    [class*="Header_header__"] :is(svg path,svg circle)[fill="#000"],
+    [class*="Header_header__"] :is(svg path,svg circle)[fill="#000000"],
+    [class*="Header_header__"] :is(svg path,svg circle)[fill="#1e1e1e"] {
+        fill:var(--ark-text)!important;
+    }
+    [class*="Header_header__"] :is(svg path,svg circle)[stroke="#000"],
+    [class*="Header_header__"] :is(svg path,svg circle)[stroke="#000000"],
+    [class*="Header_header__"] :is(svg path,svg circle)[stroke="#1e1e1e"] {
+        stroke:var(--ark-text)!important;
+    }
+    [class*="HeaderLogo_"] img,
+    [class*="Header_header__"] img[alt="Onet" i] {
+        filter:invert(1) hue-rotate(180deg);
+    }
+
+    /* Zachowaj żółte i czerwone wyróżnienia z kontrastowym tekstem. */
+    [class*="LiveVIdeo_descriptionBox__"] {
+        background-color:var(--ark-yellow)!important;
+        color:#161616!important;
+    }
+    [class*="LiveVIdeo_descriptionBox__"] :is(h3,p,span,a) {
+        color:#161616!important;
+    }
+    [class*="Label_default__"] { color:#161616!important; }
+    [class*="Common_hotnews___"] { color:#fff!important; }
+    [class*="TitleWrapper_colorWhite__"] { color:#fff!important; }
+
+    ::selection {
+        background:#344a70;
+        color:#fff;
+    }
+}
