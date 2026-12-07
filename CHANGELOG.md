@@ -1,5 +1,13 @@
 # Historia zmian
 
+## ARK Onet Dark — 1.0.1 (2026-12-07)
+
+- Obsługa zmiennych kolorystycznych systemu ODS w artykułach i działach wiadomości.
+- Ciemny nagłówek, kontenery głównej siatki i karty polecanych treści.
+- Poprawka czytelności tekstu artykułów, podpisów, dat, tagów i przycisków.
+- Ciemny odtwarzacz audio z zachowaniem działania przycisków i suwaków.
+- Zidentyfikowano problem w artykule i dziale Świat; poprawki wymagają testu po instalacji.
+
 ## ARK Onet Dark — 1.0.0 (2026-12-07)
 
 - Pierwszy eksperymentalny motyw strony głównej Onetu, przygotowany metodą vibe codingu.
