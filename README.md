@@ -1,0 +1,44 @@
+# ARK UserStyles 🌙
+
+![Vibe coding](https://img.shields.io/badge/Vibe%20coding-AI%20assisted-805ad5)
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
+Nieoficjalne, darmowe ciemne motywy CSS dla polskich serwisów informacyjnych, przeznaczone do rozszerzenia [Stylus](https://github.com/openstyles/stylus).
+
+## Dostępne motywy
+
+| Portal | Wersja | Status | Instalacja |
+| --- | --- | --- | --- |
+| Moja Oleśnica | 1.0.4 | Sprawdzony przez autora | [Zainstaluj w Stylus](https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/moja-olesnica-dark.user.css) |
+| TVN24 | 1.0.0 | Eksperymentalny (beta) | [Zainstaluj w Stylus](https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/tvn24-dark.user.css) |
+
+### Moja Oleśnica
+Ciemne tła, czytelne teksty i artykuły, formularze i sekcja komentarzy. Zachowane kolory fotografii i kategorii. Motyw sprawdzony w Brave przez autora; poprawki komentarzy zostały potwierdzone w praktyce.
+
+### TVN24
+Ciemna paleta oparta na zmiennych systemu projektowego TVN24 oraz wybranych komponentach witryny. Wersja eksperymentalna, wymagająca dalszych testów wizualnych, zwłaszcza przy zmianach struktury portalu.
+
+## Instalacja
+
+1. Zainstaluj rozszerzenie [Stylus](https://github.com/openstyles/stylus) w swojej przeglądarce (np. Brave, Chrome lub Firefox).
+2. Kliknij link instalacyjny przy wybranym motywie w tabeli.
+3. W oknie Stylus wybierz **Zainstaluj styl**.
+4. Otwórz portal i sprawdź wygląd. W razie problemów wyłącz styl w menu Stylus.
+
+Jeśli masz wcześniej wklejony ręcznie wariant tego samego CSS, wyłącz go, aby uniknąć konfliktów. Każdy styl działa tylko na swojej domenie.
+
+## Aktualizacje
+
+Pliki UserCSS zawierają numer wersji oraz bezpośredni adres aktualizacji. Stylus może sprawdzać aktualizacje z GitHub, jeśli styl zainstalowano z powyższego linku i aktualizacje są włączone. Zmiany opisane są w [CHANGELOG.md](CHANGELOG.md).
+
+## 🤖 Vibe coding — otwarcie o procesie
+
+Projekt powstał metodą **vibe codingu z pomocą AI (ChatGPT)**. ARK (Arkadiusz-87) określa koncepcję, kierunek wizualny i zgłasza problemy z czytelnością; AI wspiera analizę i pisanie CSS. Motyw Moja Oleśnica był testowany iteracyjnie przez użytkownika. TVN24 pozostaje wersją eksperymentalną, bez potwierdzonych pełnych testów wizualnych.
+
+## Zgłoszenia
+
+Problemy z kontrastem, czytelnością, komentarzami lub zmianami układu można zgłaszać w [Issues](https://github.com/Arkadiusz-87/ARK-UserStyles/issues). Podaj adres podstrony, wersję stylu oraz przeglądarkę.
+
+## Licencja
+
+Projekt udostępniany na licencji [MIT](LICENSE). Jest to niezależna, nieoficjalna modyfikacja wyglądu stron po stronie przeglądarki, bez afiliacji z wydawcami portali. Nie zawiera ich treści, zdjęć ani logotypów i nie służy do obchodzenia płatnego dostępu. Zmiany w portalach mogą wymagać poprawek stylów.
