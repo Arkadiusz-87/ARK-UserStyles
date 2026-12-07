@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         ARK Onet Dark
 @namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/onet-dark
-@version      1.0.1
+@version      1.0.2
 @description  Eksperymentalny ciemny motyw Onetu i wybranych serwisów redakcyjnych. | Vibe coding / AI-assisted development.
 @author       ARK (Arkadiusz-87)
 @license      MIT
@@ -14,7 +14,7 @@
    Bez JavaScriptu, bez ukrywania reklam czy blokad subskrypcji.
    Zakres celowo ograniczony: nie obejmuje poczty ani logowania. */
 
-@-moz-document domain("www.onet.pl"), domain("wiadomosci.onet.pl"), domain("przegladsportowy.onet.pl"), domain("kobieta.onet.pl") {
+@-moz-document domain("www.onet.pl"), domain("wiadomosci.onet.pl"), domain("przegladsportowy.onet.pl"), domain("kobieta.onet.pl"), domain("kultura.onet.pl"), domain("film.onet.pl"), domain("pogoda.onet.pl"), domain("programtv.onet.pl") {
     :root {
         --ark-bg:#14171d;
         --ark-panel:#1b2028;
@@ -268,6 +268,88 @@
     }
     :is(.ods-m-tts-player__volume-belt,.ods-a-tts-timeline__belt) {
         background-color:var(--ark-card)!important;
+    }
+
+
+    /* 1.0.2 — przegląd strony głównej: jasne szyny, ikony i kontrast. */
+    [class*="ImportantFeed_ImportantMultisourceGridLeft__"] {
+        box-shadow:-7px 0 0 var(--ark-bg),7px 0 0 var(--ark-bg)!important;
+    }
+    [class*="SectionHeader_sectionHeader__"] {
+        box-shadow:-5px 0 0 var(--ark-bg),5px 0 0 var(--ark-bg)!important;
+    }
+    :is([class*="Logo_header__"],[class*="Logo_logoLink__"]) {
+        background-color:var(--ark-bg)!important;
+    }
+    /* Animowane logo rocznicowe zawiera białe tło w samym pliku. */
+    :is(img,video)[class*="Logo_doodleImg__"] {
+        filter:invert(1) hue-rotate(180deg)!important;
+        mix-blend-mode:screen;
+    }
+    :is([class*="HeaderWeather_weatherWidget__"],
+        [class*="HeaderWeather_weatherInfo__"],
+        [class*="HeaderWeather_temperature__"],
+        [class*="NamedSectionLinks_linkDefault__"],
+        [class*="StockExchange_stockLink__"],
+        [class*="Footer_footerMenuItem__"],
+        [class*="Footer_footerMenuItemLast__"]) {
+        color:var(--ark-text)!important;
+    }
+    [class*="HeaderWeather_weatherTomorrow__"] {color:var(--ark-muted)!important;}
+    [class*="StockExchange_down__"] {color:#ff8992!important;}
+    [class*="StockExchange_up__"] {color:#79d8aa!important;}
+    :is([class*="Common_linkCardLink__"],[class*="StockExchange_wrapper__"],
+        [class*="DynamicRightFeed_header__"],[class*="WebScraping_contentDefaultDesktop__"],
+        [class*="WatchAuthorBtn_whiteNotWatched__"]) {
+        border-color:var(--ark-border)!important;
+    }
+    :is([class*="ServiceMenuTooltip_tooltip__"],[class*="ProfileImage_imageSvgWrap"]) {
+        background-color:var(--ark-card)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    [class*="ServiceMenu_serviceButtonIcon__"] :is(path,circle,rect,line,polygon):is([fill="black" i],[fill="#000" i],[fill="#000000" i],[fill="#1e1e1e" i]) {
+        fill:var(--ark-text)!important;
+    }
+    [class*="ServiceMenu_serviceButtonIcon__"] :is(path,circle,rect,line,polygon):is([stroke="black" i],[stroke="#000" i],[stroke="#000000" i],[stroke="#1e1e1e" i]) {
+        stroke:var(--ark-text)!important;
+    }
+    [class*="HeaderWeather_geo__"] { filter:brightness(1.7); }
+
+    /* Własny starszy szablon prognozy i programu TV. */
+    body.ucs-infoskin :is(.pageHeader,.layoutPage,.widgetBox,.promoBox,.mainMenu,.mapWrapper),
+    body.withFilters :is(.pageHeader,.topMenu,.topMenu__container,.topMenu__item,.bgStripe,.bgrnd,.boxTVHolder) {
+        background-color:var(--ark-panel)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    body.ucs-infoskin :is(.layoutPage,.widgetBox,.mainMenu,.promoBox) :is(a,li,span,div):not(.moodIcon):not(.mainMenuItemAccent):not(.weatherExtrasWidget__details-button):not(.seeWeatherChartsButton) {
+        color:inherit;
+    }
+    body.ucs-infoskin :is(.mainMenuItem,.weatherExtrasWidget__details-button,.seeWeatherChartsButton) {color:var(--ark-text)!important;}
+    body.ucs-infoskin :is(.mainMenuItemAccent,.weatherExtrasWidget__details-button,.seeWeatherChartsButton,.moodIcon) {
+        background-color:var(--ark-yellow)!important;
+        color:#161616!important;
+    }
+    body.ucs-infoskin :is(.row.wind.strengthLevel1,.row.wind.strengthLevel2) {
+        background-color:var(--ark-card)!important;
+        color:var(--ark-text)!important;
+    }
+    body.withFilters :is(.entry-container,.progressBar) {
+        background-color:var(--ark-panel)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    body.withFilters .entry-container:is(.thisHour,.current) {
+        background-color:var(--ark-card)!important;
+    }
+    body.withFilters :is(.entry-container,.boxTVHolder,.topMenu__item) :is(a,span,p,time) {
+        color:var(--ark-text)!important;
+    }
+    body.withFilters .progressBar > span {background-color:var(--ark-border);}
+    :is(body.ucs-infoskin,body.withFilters) .bottom-anchor__close {
+        background-color:var(--ark-panel)!important;
+        color:var(--ark-muted)!important;
     }
 
     ::selection {
