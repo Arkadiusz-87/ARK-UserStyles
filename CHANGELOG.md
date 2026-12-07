@@ -1,5 +1,13 @@
 # Historia zmian
 
+## ARK Onet Dark — 1.0.2 (2026-12-07)
+
+- Przegląd strony głównej, Wiadomości, artykułów sportowych i Kobiety oraz dodatkowych działów.
+- Poprawione białe pasy tworzone przez box-shadow, animowane logo, kontrast pogody, menu, ikon i notowań.
+- Obsługa kolejnych domen: Kultura, Film, Pogoda i Program TV (warstwa eksperymentalna).
+- Zachowane zdjęcia, kolorowe wyróżnienia i dostęp do funkcji portalu.
+- Nowe poprawki wymagają potwierdzenia wizualnego po instalacji.
+
 ## ARK Onet Dark — 1.0.1 (2026-12-07)
 
 - Obsługa zmiennych kolorystycznych systemu ODS w artykułach i działach wiadomości.
