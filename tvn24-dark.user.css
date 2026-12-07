@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         ARK TVN24 Dark
 @namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/tvn24-dark
-@version      1.0.0
+@version      1.0.1
 @description  Eksperymentalny ciemny motyw portalu TVN24. | Vibe coding / AI-assisted development.
 @author       ARK (Arkadiusz-87)
 @license      MIT
@@ -13,9 +13,9 @@
 /* Vibe-coded: pomysł, kierunek i testy użytkownika ARK; kod opracowany z pomocą ChatGPT. */
 
 @-moz-document domain("tvn24.pl") {
-    /* ARK TVN24 Dark 1.0.0 | Stylus: tvn24.pl */
+    /* ARK TVN24 Dark 1.0.1 | Stylus: tvn24.pl */
     html { color-scheme:dark; background:#14171d; }
-    [data-ds-theme="news"] {
+    :is([data-ds-theme="news"],[data-ds-theme="news-premium"]) {
     --ds-color-body-background:#14171d!important;
     --ds-color-surface-main:#1a1e26!important;
     --ds-color-surface-main-alt:#202530!important;
@@ -56,7 +56,7 @@
     --ds-color-blue-600:#9cc5ff!important;
     --ds-color-blue-500:#a4ceff!important;
     }
-    body[data-ds-theme="news"] { background:#14171d!important; color:#e8ecf4!important; }
+    body:is([data-ds-theme="news"],[data-ds-theme="news-premium"]) { background:#14171d!important; color:#e8ecf4!important; }
     .NavigationDesktop, .NavigationMobile { --navigation-desktop-background:#1a1e26!important; --navigation-mobile-background:#1a1e26!important; }
     .Dropdown { --dropdown-background:#222834!important; --dropdown-bottom-line-color:#222834!important; }
     .Panel { --panel-background:#1a1e26!important; color:#e8ecf4!important; }
@@ -94,6 +94,28 @@
     .SectionMultiTeaser--YELLOW {
     --section-multi-teaser-background:#332b13!important;
     --section-multi-teaser-title-color:#ffe58e!important;
+    }
+    /* 1.0.1 — artykuły premium (odrębny motyw news-premium). */
+    body[data-ds-theme="news-premium"] :is(
+        ._topBar_vaheh_1,._spacer_vaheh_43,._elements_1ngvt_7,
+        ._wrapper_1ec8l_1,.one-column-main-multimedium
+    ) {
+        background-color:#14171d!important;
+    }
+    body[data-ds-theme="news-premium"] ._search-teasers-module_bqclj_90 {
+        background-color:#222834!important;
+    }
+    :is(.NavigationDesktop,.NavigationMobile) img[src*="/logo/tvn24.svg"] {
+        filter:brightness(0) invert(0.92)!important;
+    }
+    /* Zachowanie kontrastu i działania oryginalnych ofert subskrypcji. */
+    mht-subscription-paywall-inline {
+        --ds-color-text-primary:#222222!important;
+        --ds-color-text-secondary:#4d4d4d!important;
+        --ds-color-text-tertiary:#757575!important;
+        --ds-color-accent:#1A4A8F!important;
+        --ds-color-link:#0053CF!important;
+        --ds-color-icon:#222222!important;
     }
     /* KONIEC */
 }
