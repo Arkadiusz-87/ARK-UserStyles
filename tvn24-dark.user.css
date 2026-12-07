@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         ARK TVN24 Dark
 @namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/tvn24-dark
-@version      1.0.1
+@version      1.0.2
 @description  Eksperymentalny ciemny motyw portalu TVN24. | Vibe coding / AI-assisted development.
 @author       ARK (Arkadiusz-87)
 @license      MIT
@@ -13,7 +13,7 @@
 /* Vibe-coded: pomysł, kierunek i testy użytkownika ARK; kod opracowany z pomocą ChatGPT. */
 
 @-moz-document domain("tvn24.pl") {
-    /* ARK TVN24 Dark 1.0.1 | Stylus: tvn24.pl */
+    /* ARK TVN24 Dark 1.0.2 | Stylus: tvn24.pl */
     html { color-scheme:dark; background:#14171d; }
     :is([data-ds-theme="news"],[data-ds-theme="news-premium"]) {
     --ds-color-body-background:#14171d!important;
@@ -117,5 +117,56 @@
         --ds-color-link:#0053CF!important;
         --ds-color-icon:#222222!important;
     }
+    /* 1.0.2 — widżety znalezione w testach 26 podstron. */
+    .TeaserBulletModule {
+        --teaser-bullet-module-background:#1a1e26!important;
+    }
+    [data-ds-theme="news-premium"] .SectionMultiTeaserFeatured {
+        --section-multi-teaser-featured-background:#26354c!important;
+    }
+    /* Jasny baner cen paliw: zmiana wyłącznie jego jasnego wariantu. */
+    .mht-banner-editor[style*="--mht-banner-editor-wrapper-background-color: #F1F3F6" i] {
+        --mht-banner-editor-wrapper-background-color:#1a1e26!important;
+        --mht-banner-editor-wrapper-border-color:#363f4e!important;
+    }
+    .mht-banner-editor[style*="--mht-banner-editor-wrapper-background-color: #F1F3F6" i]
+        .mht-banner-editor-panel-block[style*="--mht-banner-editor-panel-block-background: rgba(255, 255, 255, 1)" i] {
+        --mht-banner-editor-panel-block-background:#222834!important;
+    }
+    .mht-banner-editor[style*="--mht-banner-editor-wrapper-background-color: #F1F3F6" i]
+        .mht-banner-editor-text-block[style*="--mht-banner-editor-text-block-color: rgb(34, 34, 34)" i] {
+        --mht-banner-editor-text-block-color:#e8ecf4!important;
+    }
+    .mht-banner-editor[style*="--mht-banner-editor-wrapper-background-color: #F1F3F6" i]
+        .mht-banner-editor-text-block[style*="--mht-banner-editor-text-block-color: #1A4A8F" i] {
+        --mht-banner-editor-text-block-color:#9cc5ff!important;
+    }
+    .mht-banner-editor[style*="--mht-banner-editor-wrapper-background-color: #F1F3F6" i]
+        .mht-banner-editor-text-block[style*="--mht-banner-editor-text-block-color: #007E33" i] {
+        --mht-banner-editor-text-block-color:#82dca4!important;
+    }
+    /* Meteo — karty miejscowości, także podczas najechania. */
+    a.locations-list-s1fujyds {
+        --mht-locations-list-background-color:#1a1e26!important;
+        --mht-locations-list-primary-font-color:#9cc5ff!important;
+        --mht-locations-list-black-color:#e8ecf4!important;
+        background-color:#1a1e26!important;
+        border-color:#363f4e!important;
+    }
+    a.locations-list-s1fujyds:hover {
+        background-color:#222834!important;
+    }
+    /* Biznes — notowania walut; zachowaj znaczenie kolorów wzrostu/spadku. */
+    a.stock-index[class*="stock-quotes-current-rates-"] {
+        --mht-stock-quotes-current-rates-accent-color:#9cc5ff!important;
+        --mht-stock-quotes-current-rates-background-color:#222834!important;
+        background-color:#222834!important;
+        border-color:#363f4e!important;
+    }
+    a.stock-index[class*="stock-quotes-current-rates-"]:hover {
+        background-color:#26354c!important;
+    }
+    a.stock-index .mht-business-shared-percent-box--red { color:#ff8989!important; }
+    a.stock-index .mht-business-shared-percent-box--green { color:#82dca4!important; }
     /* KONIEC */
 }
