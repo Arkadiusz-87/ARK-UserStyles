@@ -1,0 +1,231 @@
+/* ==UserStyle==
+@name         Moja Oleśnica — Dark
+@namespace    mojaolesnica-dark
+@version      1.0.4
+@description  Ciemny motyw portalu Moja Oleśnica z zachowaniem kolorów zdjęć i kategorii. | Vibe coding / AI-assisted development.
+@author       ARK (Arkadiusz-87)
+@license      MIT
+@homepageURL  https://github.com/Arkadiusz-87/ARK-UserStyles
+@supportURL   https://github.com/Arkadiusz-87/ARK-UserStyles/issues
+@updateURL    https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/moja-olesnica-dark.user.css
+==/UserStyle== */
+
+/* Vibe-coded: pomysł, kierunek i testy użytkownika ARK; kod opracowany z pomocą ChatGPT. */
+
+@-moz-document domain("mojaolesnica.pl") {
+    :root {
+        color-scheme: dark;
+    }
+
+    /* Komentarze — ciemne karty, czytelne daty i formularz */
+    div.onelined {
+        background-color: #22252b !important;
+        background-image: none !important;
+        border-color: #383d46 !important;
+        color: #e5e7eb !important;
+        box-sizing: border-box;
+        padding: 14px !important;
+        border-radius: 6px;
+    }
+
+    div.onelined > b, div.onelined > p {
+        color: #e5e7eb !important;
+    }
+
+    div.onelined > span[style*="color: #606060" i],
+    div.onelined > span[style*="color:#606060" i] {
+        color: #a7aeb9 !important;
+    }
+
+    div.onelined a {
+        color: #a4c8ff !important;
+    }
+
+    .content form:has(textarea) > div[style*="color: #303030" i],
+    .content form:has(textarea) > div[style*="color:#303030" i] {
+        color: #e5e7eb !important;
+        background-color: #191b20 !important;
+        border-color: #383d46 !important;
+    }
+
+    .content form:has(textarea) button#submit {
+        background-color: #982326 !important;
+        color: #fff !important;
+        border-color: #702024 !important;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .content form:has(textarea) button#submit:hover {
+        background-color: #b52e32 !important;
+    }
+
+    /* Tło, tekst i odnośniki */
+    html, body {
+        background-color: #141518 !important;
+        color: #e5e7eb !important;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    h1 a, .oneline h1, .onelinem h1 {
+        color: #e5e7eb !important;
+    }
+
+    a, .newsboxmain, .onelined a, a.fb {
+        color: #a4c8ff !important;
+    }
+
+    a:hover, .newsboxmain:hover, a.fb:hover {
+        color: #d4e5ff !important;
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible,
+    select:focus-visible, textarea:focus-visible {
+        outline: 2px solid #a4c8ff !important;
+        outline-offset: 2px;
+    }
+
+    /* Białe i jasnoszare powierzchnie, również style inline */
+    .greybox,
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color: #f3f3f3" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color:#f3f3f3" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color: #f5f5f5" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color: #eeeeee" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background: #f3f3f3" i] {
+        background-color: #191b20 !important;
+        border-color: #383d46 !important;
+    }
+
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color: #fff" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color:#fff" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background: #fff" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background:#fff" i],
+    :is(div, section, article, aside, table, tr, td, th, p, span)[style*="background-color: white" i],
+    [bgcolor="#ffffff" i], [bgcolor="#fff" i], [bgcolor="white" i],
+    .modal-content {
+        background-color: #22252b !important;
+        color: #e5e7eb !important;
+        border-color: #383d46 !important;
+    }
+
+    /* Kafelki wiadomości, zachowanie oryginalnego układu */
+    div[style*="box-shadow" i]:has(> div .newsboxmain) {
+        box-shadow: 0 2px 6px #0005, 0 0 0 1px #383d46 !important;
+    }
+
+    .newsboxone, .oneline, .onelined, .onelinem,
+    :is(div, p, span, td, font, b, strong)[style*="color: #0e3d7a" i],
+    :is(div, p, span, td, font, b, strong)[style*="color:#0e3d7a" i],
+    :is(div, p, span, td, font, b, strong)[style*="color: #000000" i],
+    :is(div, p, span, td, font, b, strong)[style*="color:#000000" i],
+    font[color="#000000" i], font[color="#000" i] {
+        color: #e5e7eb !important;
+    }
+
+    .kiedy, .kiedym, .nawdown,
+    :is(div, span, p, small)[style*="color: #666666" i],
+    :is(div, span, p, small)[style*="color:#666666" i],
+    :is(div, span, p, small)[style*="color: #999999" i],
+    :is(div, span, p, small)[style*="color: #454545" i] {
+        color: #a7aeb9 !important;
+    }
+
+    /* Wstęp i tekst artykułów: portal wymusza kolor #101010 w HTML. */
+    .artykul > div > b, .artykul > div > strong {
+        color: #e5e7eb !important;
+    }
+
+    .artykul :is(b, strong, p, span, div, em, i)[style*="color: #101010" i],
+    .artykul :is(b, strong, p, span, div, em, i)[style*="color:#101010" i] {
+        color: #e5e7eb !important;
+    }
+
+    /* Podpisy i metadane artykułów */
+    .artykul :is(div, span, p)[style*="color: #717171" i],
+    .artykul :is(div, span, p)[style*="color:#717171" i] {
+        color: #a7aeb9 !important;
+    }
+
+    /* Menu, oznaczenia kategorii i akcje */
+    .menu, .menum, .nagl, a.link {
+        background-color: #982326 !important;
+        border-color: #702024 !important;
+        color: #fff !important;
+    }
+
+    .menu a, .menum a, .menumone a, .menuone,
+    .nagl h1, .nagl a, .header-content,
+    .header-content a, a.minimenu, a.aa,
+    div[style*="background-color: #202020" i] .newsboxmain,
+    a[style*="background-color:" i][style*="color: #ffffff" i],
+    a[style*="background-color:" i][style*="color:#ffffff" i] {
+        color: #fff !important;
+    }
+
+    .menu a:hover, .menumone a:hover, .header-content a:hover,
+    .nagl a:hover, a.link:hover, a.minimenu:hover {
+        color: #fff !important;
+        text-decoration: underline !important;
+    }
+
+    a.menuone { border-color: #702024 !important; }
+
+    .ogllink { border-radius: 3px; }
+    .ogllink span { color: #fff !important; }
+
+    /* Logotyp: jedyny obraz z korekcją koloru dla czytelności */
+    .top img[src*="logomojaolesnica.svg"] {
+        filter: grayscale(1) brightness(0) invert(0.91) !important;
+    }
+
+    /* Formularze, wyszukiwarka, komentarze i tabele */
+    input:not([type="image"]):not([type="checkbox"]):not([type="radio"]),
+    textarea, select, button {
+        background-color: #292d35 !important;
+        color: #e5e7eb !important;
+        border: 1px solid #383d46 !important;
+    }
+
+    input[type="submit"], input[type="button"], input[type="reset"] {
+        background-color: #982326 !important;
+        border-color: #702024 !important;
+        color: #fff !important;
+        cursor: pointer;
+    }
+
+    input::placeholder, textarea::placeholder {
+        color: #a7aeb9 !important;
+    }
+
+    hr, td, th { border-color: #383d46 !important; }
+    blockquote {
+        background-color: #191b20 !important;
+        border-color: #383d46 !important;
+        color: #e5e7eb !important;
+    }
+
+    .modal { background-color: rgba(0,0,0,.7) !important; }
+
+    /* Ostatnio dodane — jasne tytuły na ciemnym panelu bocznym */
+    a.newsboxone { color: #e5e7eb !important; }
+    a.newsboxone:hover { color: #d4e5ff !important; }
+
+    /* Stopka */
+    .footernew, .footernew1 {
+        background-color: #101114 !important;
+        border-color: #383d46 !important;
+    }
+
+    .footerinsidenew, .footerinsidenew a, .footerinsidenew b {
+        color: #a7aeb9 !important;
+    }
+
+    .footerinsidenew a:hover { color: #e5e7eb !important; }
+
+    ::selection {
+        background-color: #4c6394;
+        color: #fff;
+    }
+
+    /* Zdjęcia, reklamy, filmy i ikony pozostają bez odwracania kolorów. */
+}
