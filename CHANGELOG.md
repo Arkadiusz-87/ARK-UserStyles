@@ -1,5 +1,12 @@
 # Historia zmian
 
+## ARK TVN24 Dark — 1.0.1 (2026-12-07)
+
+- Rozszerzenie ciemnej palety na motyw `news-premium`.
+- Poprawka białych powierzchni szablonu artykułów premium i górnego paska.
+- Poprawa widoczności logo TVN24 i kontrastu nawigacji.
+- Zachowanie funkcjonalności i kontrastu ofert subskrypcji.
+
 ## Moja Oleśnica — 1.0.4 (2026-12-07)
 
 - Ciemny motyw strony głównej i artykułów.
