@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         ARK Onet Dark
 @namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/onet-dark
-@version      1.0.0
+@version      1.0.1
 @description  Eksperymentalny ciemny motyw Onetu i wybranych serwisów redakcyjnych. | Vibe coding / AI-assisted development.
 @author       ARK (Arkadiusz-87)
 @license      MIT
@@ -134,6 +134,141 @@
     [class*="Label_default__"] { color:#161616!important; }
     [class*="Common_hotnews___"] { color:#fff!important; }
     [class*="TitleWrapper_colorWhite__"] { color:#fff!important; }
+
+    /* 1.0.1 — system projektowy ODS: artykuły i strony działów. */
+    :root:has(body.ods-body-desktop, body.ods-body-mobile, .ods-article-body, .ods-l-main-content) {
+        --colors-page-bg:var(--ark-bg)!important;
+        --color-page-primaryBg:var(--ark-bg)!important;
+        --color-page-secondaryBg:var(--ark-panel)!important;
+        --color-header-bg:var(--ark-bg)!important;
+        --color-header-line:var(--ark-border)!important;
+        --color-header-icon:var(--ark-text)!important;
+        --color-header-iconOld:var(--ark-text)!important;
+        --color-header-iconHover:var(--ark-link)!important;
+        --color-header-iconHoverOld:var(--ark-link)!important;
+        --color-header-iconBgHover:var(--ark-card)!important;
+        --color-header-iconBgFocus:var(--ark-card)!important;
+        --color-header-iconBgPressed:var(--ark-card)!important;
+        --color-text-heading:var(--ark-text)!important;
+        --color-text-paragraph:var(--ark-text)!important;
+        --color-text-cardTitle:var(--ark-text)!important;
+        --color-text-cardTitleXS:var(--ark-text)!important;
+        --color-text-categoryCardDark:var(--ark-text)!important;
+        --color-text-caption:var(--ark-muted)!important;
+        --color-text-captionDark:var(--ark-muted)!important;
+        --color-text-categoryCard:var(--ark-muted)!important;
+        --color-text-categoryCardLight:var(--ark-muted)!important;
+        --color-link-main:var(--ark-link)!important;
+        --color-link-hover:#c7deff!important;
+        --color-link-pressed:#c7deff!important;
+        --colors-link-main:var(--ark-link)!important;
+        --colors-link-hover:#c7deff!important;
+        --colors-link-pressed:#c7deff!important;
+        --color-button-secondaryBg:var(--ark-card)!important;
+        --color-button-secondaryBgHover:#2d3542!important;
+        --color-button-secondaryBgPressed:#303947!important;
+        --color-button-secondaryBgInactive:var(--ark-panel)!important;
+        --color-button-secondaryFont:var(--ark-text)!important;
+        --color-button-secondaryFontHover:var(--ark-link)!important;
+        --color-button-secondaryFontInactive:var(--ark-muted)!important;
+        --color-button-secondaryOutline:var(--ark-border)!important;
+        --color-navigation-bg:var(--ark-panel)!important;
+        --color-navigation-bgNav:var(--ark-panel)!important;
+        --color-navigation-bgHover:var(--ark-card)!important;
+        --color-navigation-bgActive:var(--ark-card)!important;
+        --color-navigation-bgPressed:var(--ark-card)!important;
+        --color-navigation-bgSpecial:var(--ark-panel)!important;
+        --color-navigation-bgSpecialHover:var(--ark-card)!important;
+        --color-navigation-bgSpecialActive:var(--ark-card)!important;
+        --color-navigation-bgSpecialPressed:var(--ark-card)!important;
+        --color-navigation-text:var(--ark-text)!important;
+        --color-navigation-line:var(--ark-border)!important;
+        --color-navigation-lineSpecial:var(--ark-border)!important;
+        --color-footer-bg:var(--ark-panel)!important;
+        --color-footer-text:var(--ark-text)!important;
+        --color-footer-link:var(--ark-link)!important;
+        --color-footer-hover:#c7deff!important;
+        --color-footer-line:var(--ark-border)!important;
+        --color-footer-topLine:var(--ark-border)!important;
+        --color-footer-press:var(--ark-text)!important;
+        --color-divider-text1:var(--ark-text)!important;
+        --color-divider-text2:var(--ark-text)!important;
+        --color-divider-dividerLine:var(--ark-border)!important;
+        --color-ads-bg:var(--ark-panel)!important;
+        --color-czatai-surface:var(--ark-card)!important;
+        --color-neutral-10:var(--ark-bg)!important;
+        --color-neutral-20:var(--ark-panel)!important;
+        --color-neutral-30:var(--ark-card)!important;
+        --color-neutral-40:var(--ark-border)!important;
+        --color-neutral-50:#536071!important;
+        --colors-neutral-10:var(--ark-bg)!important;
+        --colors-neutral-20:var(--ark-panel)!important;
+        --colors-neutral-30:var(--ark-panel)!important;
+        --colors-neutral-40:var(--ark-border)!important;
+        --colors-neutral-50:var(--ark-border)!important;
+        --layout-cards-title_font_color:var(--ark-text)!important;
+    }
+
+    /* Białe ramy siatki i kontener nagłówka. */
+    :is(.ods-body-desktop,.ods-body-mobile) :is(.main-content,.ods-l-main-content,.ods-o-header-desktop__container) {
+        background-color:var(--ark-bg)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    :is(.ods-o-header-desktop,.ods-o-header-mobile) {
+        background-color:var(--ark-bg)!important;
+        border-color:var(--ark-border)!important;
+    }
+    .ods-a-logo-main__image { filter:invert(1) hue-rotate(180deg)!important; }
+    .ods-m-header-icon__icon,
+    .ods-m-search-google__icon-search { color:var(--ark-text)!important; }
+    .ods-m-search-google { background-color:var(--ark-panel)!important; border-color:var(--ark-border)!important; }
+    .ods-m-search-google__input { background-color:transparent!important; }
+
+    /* Tekst artykułu ma też elementy DIV, nie tylko P. */
+    :is(.ods-article-lead,.ods-article-body) {
+        background-color:var(--ark-bg)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    :is(.ods-a-body-text,.ods-a-lead-text,.ods-m-title-divider-s__title-text--bold,.ods-m-tags__title) {
+        color:var(--ark-text)!important;
+    }
+    .ods-a-body-text :is(strong,b,em,li,span):not(a span) { color:inherit!important; }
+    .ods-a-body-text a { color:var(--ark-link)!important; }
+    :is(.ods-a-caption,.ods-a-caption--dark,.ods-a-ai-info,.ods-a-link--breadcrumb__text) {
+        color:var(--ark-muted)!important;
+    }
+    :is(.ods-m-author-authorship__author-item,.ods-m-inline-summary-container__wrapper,
+        .ods-o-intext-card__wrapper,.ods-o-card__link--media) {
+        background-color:var(--ark-card)!important;
+        border-color:var(--ark-border)!important;
+        color:var(--ark-text)!important;
+    }
+    .ods-a-button__secondary {
+        background-color:var(--ark-card)!important;
+        color:var(--ark-text)!important;
+        border-color:var(--ark-border)!important;
+    }
+    .ods-a-button__secondary .ods-a-button__label { color:var(--ark-text)!important; }
+    .ods-a-button__secondary:hover { background-color:#2d3542!important; }
+    .ods-a-button__ai, .ods-a-button__ai .ods-a-button__label {
+        color:#161616!important;
+    }
+
+    /* Odtwarzacz audio — zachowaj żółty przycisk i działanie suwaków. */
+    :is(.ods-m-tts-player,.ods-m-tts-player__player-bar) {
+        background-color:var(--ark-panel)!important;
+        color:var(--ark-text)!important;
+    }
+    :is(.ods-o-inline-tts-player__title,.ods-a-tts-speed-control__button,
+        .ods-m-tts-player__speech-icon,.ods-m-tts-player__time,.ods-m-tts-player__length,
+        .ods-m-tts-player__time-separator,.ods-a-tts-logo-elevenlabs) {
+        color:var(--ark-text)!important;
+    }
+    :is(.ods-m-tts-player__volume-belt,.ods-a-tts-timeline__belt) {
+        background-color:var(--ark-card)!important;
+    }
 
     ::selection {
         background:#344a70;
