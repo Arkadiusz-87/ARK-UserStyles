@@ -1,5 +1,12 @@
 # Historia zmian
 
+## ARK OleśnicaInfo Dark — 1.0.0 (2026-12-10)
+
+- Pierwsza publikacja ciemnego motywu dla olesnicainfo.pl.
+- Ciemne powierzchnie, nawigacja, karty, teksty, artykuły i formularze.
+- Metadane UserCSS oraz adres instalacji i aktualizacji przez GitHub.
+- Motyw eksperymentalny opracowany metodą vibe codingu.
+
 ## ARK Onet Dark — 1.0.2 (2026-12-07)
 
 - Przegląd strony głównej, Wiadomości, artykułów sportowych i Kobiety oraz dodatkowych działów.
@@ -54,4 +61,4 @@
 - Metadane UserCSS i adres aktualizacji.
 - Wymagane dalsze testy wizualne.
 
-Oba motywy powstały metodą vibe codingu z pomocą ChatGPT.
+Motywy powstały metodą vibe codingu z pomocą ChatGPT.
