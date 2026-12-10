@@ -1,0 +1,144 @@
+/* ==UserStyle==
+@name         ARK OleśnicaInfo Dark
+@namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/olesnicainfo-dark
+@version      1.0.0
+@description  Ciemny motyw portalu OleśnicaInfo. | Vibe coding / AI-assisted development.
+@author       ARK (Arkadiusz-87)
+@license      MIT
+@homepageURL  https://github.com/Arkadiusz-87/ARK-UserStyles
+@supportURL   https://github.com/Arkadiusz-87/ARK-UserStyles/issues
+@updateURL    https://raw.githubusercontent.com/Arkadiusz-87/ARK-UserStyles/main/olesnicainfo-dark.user.css
+==/UserStyle== */
+
+/* Vibe-coded: pomysł i kierunek ARK; kod opracowany z pomocą ChatGPT. */
+
+@-moz-document url-prefix("https://olesnicainfo.pl/") {
+/* ARK OleśnicaInfo Dark 1.0.0 — standardowy edytor Stylus */
+:root {
+  color-scheme: dark;
+  --ark-bg: #14171d;
+  --ark-panel: #1a1e26;
+  --ark-card: #222834;
+  --ark-hover: #2b3443;
+  --ark-text: #e8ecf4;
+  --ark-muted: #a7b3c5;
+  --ark-border: #363f4e;
+  --ark-link: #9cc5ff;
+  --ark-accent: #8ab8ff;
+}
+
+html, body {
+  background: var(--ark-bg) !important;
+  color: var(--ark-text) !important;
+  color-scheme: dark;
+}
+
+/* Główne powierzchnie — nie zmieniaj tła zdjęć ani osadzonych materiałów. */
+:is(header, footer, nav, main, aside, section, article,
+    .container, .wrapper, .content, .main, .sidebar,
+    .site, .site-header, .site-footer, .site-content,
+    .page, .page-content, .main-content, .content-area,
+    .entry-content, .post-content, .article-content,
+    .article-body, .post, .posts, .news-list,
+    .list, .box, .module, .widget, .card, .panel,
+    [class*="__container"], [class*="__wrapper"],
+    [class*="-container"], [class*="-wrapper"]):not([class*="advert"]):not([class*="banner"]):not([class*="cookie"]):not([class*="consent"]) {
+  border-color: var(--ark-border) !important;
+}
+
+/* Kontenery strony, nagłówek, nawigacja, stopka. */
+:is(.site, .site-content, .site-header, .site-footer,
+    .main-content, .content-area, .page-content,
+    .header, .footer, .navbar, .navigation,
+    .main-navigation, .mobile-menu, .offcanvas,
+    .off-canvas, .dropdown-menu, .submenu,
+    .search-panel, .search-form, .breadcrumbs,
+    .breadcrumb, .pagination, .page-numbers) {
+  background-color: var(--ark-panel) !important;
+  color: var(--ark-text) !important;
+  border-color: var(--ark-border) !important;
+}
+
+/* Białe powierzchnie w układach redakcyjnych — bez agresywnego 'div *'. */
+:is(main, article, aside, section, header, footer, nav) :is(
+    [class*="bg-white"], [class*="bg-light"],
+    [class*="background-white"], [class*="background-light"],
+    [class*="white-bg"], [class*="light-bg"]),
+:is(.bg-white, .bg-light, .bg-lightgray, .bg-grey, .bg-gray) {
+  background-color: var(--ark-panel) !important;
+  color: var(--ark-text) !important;
+}
+
+:is(.card, .news-card, .post-card, .article-card,
+    .item, .box, .widget, .panel, .sidebar-widget,
+    .related-posts, .related-articles, .latest-posts,
+    .popular-posts, .article-related, .post-related,
+    .search-results, .comments-area, #comments,
+    .comment-list, .comment-body) {
+  background-color: var(--ark-card) !important;
+  color: var(--ark-text) !important;
+  border-color: var(--ark-border) !important;
+}
+:is(.card, .news-card, .post-card, .article-card, .item):hover {
+  border-color: #506078 !important;
+}
+
+/* Kolory tekstu. Zostaw własne akcenty znaczników kategorii. */
+:is(main, article, aside, footer, header, nav) :is(
+    h1, h2, h3, h4, h5, h6, p, li, blockquote, strong,
+    b, em, time, figcaption, caption) {
+  color: var(--ark-text) !important;
+}
+:is(.entry-content, .post-content, .article-content, .article-body)
+    :is(p, li, span, div, strong, em) {
+  color: var(--ark-text) !important;
+}
+:is(.date, .post-date, .entry-meta, .post-meta, .author,
+    .breadcrumbs, .breadcrumb, .caption, figcaption,
+    .published, .timestamp, .meta, small) {
+  color: var(--ark-muted) !important;
+}
+
+a { color: var(--ark-link); }
+a:hover, a:focus-visible { color: #c7deff; }
+:is(h1, h2, h3, h4, h5, h6) a,
+:is(.card, .news-card, .post-card, .article-card,
+    .entry-title, .post-title, .article-title) a {
+  color: var(--ark-text) !important;
+}
+:is(h1, h2, h3, h4, h5, h6) a:hover,
+:is(.card, .news-card, .post-card, .article-card,
+    .entry-title, .post-title, .article-title) a:hover {
+  color: var(--ark-link) !important;
+}
+:is(nav, header, footer) a { color: var(--ark-text) !important; }
+:is(nav, header, footer) a:hover { color: var(--ark-link) !important; }
+
+/* Artykuły, wyróżnienia, cytaty i tabele. */
+:is(.entry-content, .post-content, .article-content, .article-body)
+    :is(a, a span) { color: var(--ark-link) !important; }
+blockquote, pre, code, kbd, samp {
+  background-color: var(--ark-card) !important;
+  color: var(--ark-text) !important;
+  border-color: var(--ark-border) !important;
+}
+table, th, td, hr {
+  border-color: var(--ark-border) !important;
+}
+th { background-color: var(--ark-card) !important; color: var(--ark-text) !important; }
+td { background-color: var(--ark-panel) !important; color: var(--ark-text) !important; }
+
+/* Wyszukiwarka, formularze i ewentualne komentarze. */
+:is(input:not([type="checkbox"]):not([type="radio"]),
+    textarea, select, [contenteditable="true"]) {
+  background-color: var(--ark-card) !important;
+  color: var(--ark-text) !important;
+  border: 1px solid var(--ark-border) !important;
+  caret-color: var(--ark-link) !important;
+}
+:is(input, textarea)::placeholder { color: var(--ark-muted) !important; opacity: 1; }
+:is(input, textarea, select, button, a):focus-visible {
+  outline: 2px solid var(--ark-accent) !important;
+  outline-offset: 2px;
+}
+}
