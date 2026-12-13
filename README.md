@@ -1,5 +1,10 @@
 # ARK UserStyles 🌙
 
+> [!NOTE]
+> **PL:** Ten projekt powstał na mój własny użytek, z pomocą AI. Nie testowałem go we wszystkich konfiguracjach. Udostępniam go bez gwarancji; korzystasz na własną odpowiedzialność.
+>
+> **EN:** I built this project for my own use with help from AI. I haven’t tested it in every setup. It’s provided as-is, without warranty; use it at your own risk.
+
 ![Vibe coding](https://img.shields.io/badge/Vibe%20coding-AI%20assisted-805ad5)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
