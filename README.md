@@ -1,11 +1,10 @@
 # ARK UserStyles 🌙
 
 > [!NOTE]
-> **PL:** Ten projekt powstał na mój własny użytek, z pomocą AI. Nie testowałem go we wszystkich konfiguracjach. Udostępniam go bez gwarancji; korzystasz na własną odpowiedzialność.
+> **PL:** Projekt powstał na własny użytek metodą **vibe codingu z pomocą AI (ChatGPT)**. [ARK (Arkadiusz-87)](https://github.com/Arkadiusz-87) określa koncepcję i kierunek wizualny oraz zgłasza problemy z czytelnością; AI wspiera analizę i pisanie CSS. Projekt nie był testowany we wszystkich konfiguracjach. Jest udostępniany bez gwarancji; korzystasz na własną odpowiedzialność.
 >
-> **EN:** I built this project for my own use with help from AI. I haven’t tested it in every setup. It’s provided as-is, without warranty; use it at your own risk.
+> **EN:** This personal project was built through **vibe coding with AI (ChatGPT)**. [ARK (Arkadiusz-87)](https://github.com/Arkadiusz-87) defines the concept and visual direction and flags readability issues; AI helps with analysis and CSS. The project hasn’t been tested in every setup. It’s provided as-is, without warranty; use it at your own risk.
 
-![Vibe coding](https://img.shields.io/badge/Vibe%20coding-AI%20assisted-805ad5)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 Nieoficjalne, darmowe ciemne motywy CSS dla polskich serwisów informacyjnych, przeznaczone do rozszerzenia [Stylus](https://github.com/openstyles/stylus).
@@ -29,7 +28,7 @@ Ciemna paleta oparta na zmiennych systemu projektowego TVN24 oraz wybranych komp
 Ciemny motyw przygotowany na podstawie struktury strony głównej Onetu. Wersja 1.0.1 dodaje obsługę systemu ODS używanego w artykułach oraz działach wiadomości. Obejmuje także eksperymentalną warstwę dla Wiadomości, Przeglądu Sportowego i Kobiety; artykuły oraz widżety wymagają dalszych testów wizualnych. Wersja 1.0.2 poprawia białe pasy, animowane logo i kontrast widżetów strony głównej oraz rozszerza eksperymentalną obsługę na Kulturę, Film, Pogodę i Program TV. Nie obejmuje poczty i logowania.
 
 ### OleśnicaInfo
-Ciemna paleta dla portalu olesnicainfo.pl, obejmująca kontenery, nagłówek, nawigację, artykuły, karty, formularze i komentarze. Pierwsza wersja eksperymentalna, przygotowana metodą vibe codingu; wymaga dalszych testów wizualnych.
+Ciemna paleta dla portalu olesnicainfo.pl, obejmująca kontenery, nagłówek, nawigację, artykuły, karty, formularze i komentarze. Pierwsza wersja eksperymentalna i wymaga dalszych testów wizualnych.
 
 ## Instalacja
 
@@ -43,10 +42,6 @@ Jeśli masz wcześniej wklejony ręcznie wariant tego samego CSS, wyłącz go, a
 ## Aktualizacje
 
 Pliki UserCSS zawierają numer wersji oraz bezpośredni adres aktualizacji. Stylus może sprawdzać aktualizacje z GitHub, jeśli styl zainstalowano z powyższego linku i aktualizacje są włączone. Zmiany opisane są w [CHANGELOG.md](CHANGELOG.md).
-
-## 🤖 Vibe coding — otwarcie o procesie
-
-Projekt powstał metodą **vibe codingu z pomocą AI (ChatGPT)**. ARK (Arkadiusz-87) określa koncepcję, kierunek wizualny i zgłasza problemy z czytelnością; AI wspiera analizę i pisanie CSS. Motyw Moja Oleśnica był testowany iteracyjnie przez użytkownika. TVN24 pozostaje wersją eksperymentalną, bez potwierdzonych pełnych testów wizualnych.
 
 ## Zgłoszenia
 
