@@ -1,5 +1,12 @@
 # Historia zmian
 
+## ARK TVN24 Dark — 1.0.4 (2026-12-18)
+
+- Po instalacji 1.0.3 potwierdzono ciemne tło pięciu zwykłych artykułów. W trzech tekstach premium pozostały jasne kontenery.
+- Dodano reguły dla tła i tytułów premium oraz przejścia do oferty. Formularz zakupu pozostaje bez zmian.
+- Poprawiono kolory panelu najnowszych informacji, nazw działów, dat, podpisów multimediów, kart, paska wiadomości i filtrów wyszukiwania.
+- Rozjaśniono oznaczenia zmian kursów oraz nagłówki prognozy i daty na wykresie pogody. Wersja 1.0.4 wymaga weryfikacji po instalacji.
+
 ## ARK TVN24 Dark — 1.0.3 (2026-12-17)
 
 - Zmieniono selektory tła kolumn, nagłówka i multimediów w artykułach, aby nie zależały od generowanych końcówek nazw klas.
