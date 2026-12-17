@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         ARK TVN24 Dark
 @namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/tvn24-dark
-@version      1.0.2
+@version      1.0.3
 @description  Eksperymentalny ciemny motyw portalu TVN24. | Vibe coding / AI-assisted development.
 @author       ARK (Arkadiusz-87)
 @license      MIT
@@ -13,7 +13,7 @@
 /* Vibe-coded: pomysł, kierunek i testy użytkownika ARK; kod opracowany z pomocą ChatGPT. */
 
 @-moz-document domain("tvn24.pl") {
-    /* ARK TVN24 Dark 1.0.2 | Stylus: tvn24.pl */
+    /* ARK TVN24 Dark 1.0.3 | Stylus: tvn24.pl */
     html { color-scheme:dark; background:#14171d; }
     :is([data-ds-theme="news"],[data-ds-theme="news-premium"]) {
     --ds-color-body-background:#14171d!important;
@@ -85,8 +85,21 @@
     .SocialButton { --social-button-background:#222834!important; }
     .Poll { --poll-poll-background:#222834!important; --poll-poll-primary-color:#9cc5ff!important; --poll-primary-weak-color:#26354c!important; }
     .OnlineVote { --online-vote-online-vote-background:#222834!important; --online-vote-online-vote-primary-color:#9cc5ff!important; --online-vote-primary-weak-color:#26354c!important; }
-    :is(._columns_11poj_11,._content_ltqpk_1,._multimedium_z5y5n_1) {
-    background-color:#14171d!important;
+    /* 1.0.3 — układ artykułu. Końcówki klas zmieniają się przy aktualizacjach TVN24. */
+    .page-container-inside :is([class^="_columns_"],[class*=" _columns_"]):has(> main),
+    .page-container-inside main :is([class^="_content_"],[class*=" _content_"]):has(> h1),
+    .page-container-inside main figure:is([class^="_multimedium_"],[class*=" _multimedium_"]) {
+        background-color:#14171d!important;
+    }
+    .page-container-inside main .tags-list .Tag--link,
+    .page-container-inside form.SearchBar {
+        background-color:#222834!important;
+        color:#dce4f1!important;
+        border-color:#363f4e!important;
+    }
+    .page-container-inside main .tags-list .Tag--link:hover {
+        background-color:#26354c!important;
+        color:#c4dfff!important;
     }
     .subscription-catalog-button img[src*="tvn24plus.svg"] {
     filter:brightness(0) invert(1);
