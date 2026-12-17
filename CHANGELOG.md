@@ -1,5 +1,11 @@
 # Historia zmian
 
+## ARK TVN24 Dark — 1.0.3 (2026-12-17)
+
+- Zmieniono selektory tła kolumn, nagłówka i multimediów w artykułach, aby nie zależały od generowanych końcówek nazw klas.
+- Dodano ciemne tła tagów i formularza wyszukiwania.
+- Dopasowanie selektorów sprawdzono w Brave na artykułach z działów Polska, Świat i TVN Warszawa. Wygląd po instalacji wymaga potwierdzenia.
+
 ## ARK OleśnicaInfo Dark — 1.0.0 (2026-12-10)
 
 - Pierwsza publikacja ciemnego motywu dla olesnicainfo.pl.
