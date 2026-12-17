@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         ARK TVN24 Dark
 @namespace    https://github.com/Arkadiusz-87/ARK-UserStyles/tvn24-dark
-@version      1.0.3
+@version      1.0.4
 @description  Eksperymentalny ciemny motyw portalu TVN24. | Vibe coding / AI-assisted development.
 @author       ARK (Arkadiusz-87)
 @license      MIT
@@ -13,7 +13,7 @@
 /* Vibe-coded: pomysł, kierunek i testy użytkownika ARK; kod opracowany z pomocą ChatGPT. */
 
 @-moz-document domain("tvn24.pl") {
-    /* ARK TVN24 Dark 1.0.3 | Stylus: tvn24.pl */
+    /* ARK TVN24 Dark 1.0.4 | Stylus: tvn24.pl */
     html { color-scheme:dark; background:#14171d; }
     :is([data-ds-theme="news"],[data-ds-theme="news-premium"]) {
     --ds-color-body-background:#14171d!important;
@@ -181,5 +181,62 @@
     }
     a.stock-index .mht-business-shared-percent-box--red { color:#ff8989!important; }
     a.stock-index .mht-business-shared-percent-box--green { color:#82dca4!important; }
+    /* 1.0.4 — artykuły TVN24+ i ich nagłówki, niezależnie od sufiksów CSS. */
+    body[data-ds-theme="news-premium"] .page-container-inside > [class^="_elements_"],
+    body[data-ds-theme="news-premium"] .page-container-inside [class^="_elements_"]:has(> main),
+    body[data-ds-theme="news-premium"] .page-container-inside [class^="_wrapper_"]:has(> h1.Title),
+    body[data-ds-theme="news-premium"] main .premiumBreak > div:first-child > div:has(> .TextBox) {
+        background-color:#14171d!important;
+        color:#e8ecf4!important;
+    }
+    /* Zachowaj przejście do oferty oraz oryginalną widoczność treści. */
+    body[data-ds-theme="news-premium"] main .premiumBreak > div:first-child > div:first-child:empty {
+        background-image:linear-gradient(transparent,#14171d)!important;
+    }
+    main .premiumBreak > div:first-child > div > .TextBox,
+    .LatestTeasers > div > .TextBox,
+    .LatestTeasers li > a.TextBox,
+    .LatestTeasers li > a.TextBox > span,
+    .TeaserBullet .TextBox--clamp > span,
+    .TeaserSpecial-description > span,
+    .SectionTeaserCard .TextBox--clamp > span,
+    .mht-locations-list article > .TextBox,
+    .NavigationDesktop-header > a,
+    .NavigationMobile-header > a {
+        color:#e8ecf4!important;
+    }
+    .LatestTeasers li > a.TextBox:hover > span,
+    .SectionTeaser .Label--info:not(.Label--filled):not(.Label--link),
+    .SectionMultiTeaser--BLUE .Authors--authorName,
+    .SectionMultiTeaser--NAVY_BLUE .Authors--authorName,
+    [class*="stock-quotes-current-rates-"].widget-title {
+        color:#a4ceff!important;
+    }
+    .page-container-inside :is([class^="_dates_"],[class*=" _dates_"],[class^="_headerContainer_"]) time,
+    .Authors--authorNames > span > span:not(.Authors--authorName),
+    .AuthorsModule-authorDesc > span,
+    figcaption .MediaDescription,
+    figcaption .Source--sources > div {
+        color:#c3cad8!important;
+    }
+    /* Belka strony głównej i filtry wyników wyszukiwania. */
+    .TeaserBarRoot, .TeaserBarViewport,
+    main .search-header > div > div,
+    main .search-header [class*="_sectionColumn_"],
+    main [class*="_tabsSearchFilters_"] .Tabs {
+        background-color:#1a1e26!important;
+        border-color:#363f4e!important;
+        color:#e8ecf4!important;
+    }
+    main [class*="_tabsSearchFilters_"] .Tabs-tab svg { color:#a4ceff!important; }
+    .page-container-inside .mht-business-shared-percent-box--red { color:#ff8989!important; }
+    .page-container-inside .mht-business-shared-percent-box--green { color:#82dca4!important; }
+    .stock-widget-navbar > div:not(.mht-stock-quotes--navbarItemActive):not(:empty) {
+        color:#c3cad8!important;
+    }
+    weather-chart [class*="mht-weather-chart-body-container"] > div > div:has(> .TextBox:only-child) {
+        background-color:#1a1e26!important;
+        color:#e8ecf4!important;
+    }
     /* KONIEC */
 }
